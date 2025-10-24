@@ -29,10 +29,10 @@ Ana dal (`main`) stabil kalmalıdır. Herkes kendi görevini, ana koddan ayrılm
     ```
 2.  **Kendi Dalını Oluştur:** Göreve başlamadan önce kendi dalınızı yaratın ve ona geçin.
 
-| Kullanıcı | Görev Odaklı Dal | Örnek Komut |
+|| Görev Odaklı Dal | Örnek Komut |
 | :--- | :--- | :--- |
-| **Siz** | Veri Temizleme & ML Modeli | `git checkout -b feature/veri-analizi` |
-| **Sevvlay** | Backend & Chatbot | `git checkout -b feature/mini-soar` |
+|| Veri Temizleme & ML Modeli | `git checkout -b feature/veri-analizi` |
+|| Backend & Chatbot | `git checkout -b feature/mini-soar` |
 
 ### Adım B: İlerleme Kaydetme ve Paylaşım (Push Mantığı)
 
