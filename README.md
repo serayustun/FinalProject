@@ -12,7 +12,7 @@ Bu adımlar, projenin en başta doğru bir şekilde başlatılması için gerekl
 | :--- | :--- | :--- |
 | **1. Klonlama** | Projenin kodunu GitHub'dan yerel bilgisayara indirir. | `git clone [Depo Adresi]` |
 | **2. Sanal Ortam** | Projenin kütüphanelerini izole eden çalışma alanı (`.venv`) oluşturulur. | `python -m venv .venv` |
-| **3. Ortamı Aktifleştirme** | Sanal ortama geçiş yapılır. (Çalışmaya başlamadan önce her zaman yapılmalıdır!) | `source .venv/bin/activate` (Mac/Linux) |
+| **3. Ortamı Aktifleştirme** | Sanal ortama geçiş yapılır. (Çalışmaya başlamadan önce her zaman yapılmalıdır!) | `.venv\Scripts\activate` |
 | **4. Kütüphane Yükleme** | Proje için gereken tüm araçları (Pandas, Scikit-learn, Requests, vb.) kurar. | `pip install -r requirements.txt` |
 
 ---
